@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+*{
+    box-sizing: border-box;
+}
+
+.shape {
+    border-radius: 36px 183px 183px 31px;
+    -webkit-border-radius: 36px 183px 183px 31px;
+    -moz-border-radius: 36px 183px 183px 31px; }
+
+.shadow {
+    -webkit-box-shadow: 5px 5px 15px 5px #000000; 
+box-shadow: 5px 5px 15px 5px #000000;
+}
+
